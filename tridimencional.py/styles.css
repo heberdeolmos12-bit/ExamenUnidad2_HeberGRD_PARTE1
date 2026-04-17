@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    background: #0f172a; /* azul oscuro */
+    color: #e2e8f0;
+    text-align: center;
+}
+
+header {
+    background: #22c55e; /* verde */
+    color: #022c22;
+    padding: 20px;
+}
+
+section {
+    margin: 20px;
+}
+
+.box {
+    width: 100px;
+    height: 100px;
+    background: #4ade80; /* verde claro */
+    margin: 10px auto;
+    transition: 1s;
+}
+
+button {
+    padding: 10px;
+    background: #f59e0b; /* naranja */
+    color: #1f2937;
+    border: none;
+    border-radius: 5px;
+}
